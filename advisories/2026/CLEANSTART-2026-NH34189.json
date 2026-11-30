@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-NH34189",
+  "summary": "Security fix for GO-2026-5932 applied in: kafka_exporter 1.10.0-r1, kots 1.131.8-r1, kots 1.134.5-r1",
+  "details": "GO-2026-5932 affects multiple packages. This issue is resolved in later releases. See references for individual vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "kafka_exporter",
+        "purl": "pkg:apk/cleanstart/kafka_exporter"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "kots",
+        "purl": "pkg:apk/cleanstart/kots"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.131.8-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "kots",
+        "purl": "pkg:apk/cleanstart/kots"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.134.5-r1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GO-2026-5932"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-NH34189.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GO-2026-5932"
+    }
+  ],
+  "published": "2026-11-30T00:36:25.006929Z",
+  "modified": "2026-11-27T12:49:18Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
