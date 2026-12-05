@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-VB76598",
+  "summary": "Security fix for GHSA-jq53-42q6-pqr5 applied in: c-ares 1.34.6-r0",
+  "details": "Security vulnerability affects the c-ares package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "c-ares",
+        "purl": "pkg:apk/cleanstart/c-ares"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.34.6-r0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-jq53-42q6-pqr5"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-VB76598.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-jq53-42q6-pqr5"
+    }
+  ],
+  "published": "2026-12-05T00:43:28.916554Z",
+  "modified": "2026-12-03T12:14:50Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
