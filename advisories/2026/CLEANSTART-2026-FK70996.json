@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-FK70996",
+  "summary": "Security fix for GHSA-7cp4-9h55-9589 applied in: airflow-3 3.4.0-r3",
+  "details": "Security vulnerability affects the airflow-3 package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "airflow-3",
+        "purl": "pkg:apk/cleanstart/airflow-3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.0-r3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-7cp4-9h55-9589"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-FK70996.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-7cp4-9h55-9589"
+    }
+  ],
+  "published": "2026-12-19T00:36:48.904802Z",
+  "modified": "2026-12-17T19:45:02Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}

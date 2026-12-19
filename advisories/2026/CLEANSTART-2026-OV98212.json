@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-OV98212",
+  "summary": "Security fix for GHSA-x27v-cqwr-28jx applied in: dex 2.43.1-r12, dex 2.45.1-r13, dex 2.44.0-r16",
+  "details": "Security vulnerability affects the dex package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "dex",
+        "purl": "pkg:apk/cleanstart/dex"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.43.1-r12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "dex",
+        "purl": "pkg:apk/cleanstart/dex"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.45.1-r13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "dex",
+        "purl": "pkg:apk/cleanstart/dex"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.44.0-r16"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-x27v-cqwr-28jx"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-OV98212.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-x27v-cqwr-28jx"
+    }
+  ],
+  "published": "2026-12-19T00:38:49.510811Z",
+  "modified": "2026-12-16T06:39:09Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
