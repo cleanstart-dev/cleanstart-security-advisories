@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-NP89508",
+  "summary": "### Summary\n\nA path traversal vulnerability exists on Windows when using the non-default configuration options `UPLOAD_DIR` and `UPLOAD_KEEP_FILENAME=True`",
+  "details": "Security vulnerability affects the litellm-database package. ### Summary A path traversal vulnerability exists on Windows when using the non-default configuration options `UPLOAD_DIR` and `UPLOAD_KEEP_FILENAME=True`.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "litellm-database",
+        "purl": "pkg:apk/cleanstart/litellm-database"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.110.4-r3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-154999"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-NP89508.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/CVE-2026-154999"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154999"
+    }
+  ],
+  "published": "2026-12-23T00:37:33.959587Z",
+  "modified": "2026-12-22T09:18:24Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
