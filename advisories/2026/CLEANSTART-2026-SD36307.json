@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-SD36307",
+  "summary": "Security fix for GHSA-w3c3-gp3p-3wxm applied in: gotenberg 9.12.0-r2",
+  "details": "Security vulnerability affects the gotenberg package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "gotenberg",
+        "purl": "pkg:apk/cleanstart/gotenberg"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.12.0-r2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-w3c3-gp3p-3wxm"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-SD36307.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-w3c3-gp3p-3wxm"
+    }
+  ],
+  "published": "2026-12-24T00:40:34.163150Z",
+  "modified": "2026-12-21T06:44:30Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
