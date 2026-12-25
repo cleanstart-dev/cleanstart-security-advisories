@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-BU02948",
+  "summary": "Security fix for GHSA-rvrg-hgq3-7xhv applied in: litellm-database 1.97.1-r6",
+  "details": "Security vulnerability affects the litellm-database package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "litellm-database",
+        "purl": "pkg:apk/cleanstart/litellm-database"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.97.1-r6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-rvrg-hgq3-7xhv"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-BU02948.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-rvrg-hgq3-7xhv"
+    }
+  ],
+  "published": "2026-12-25T00:36:53.332585Z",
+  "modified": "2026-12-24T06:17:08Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}

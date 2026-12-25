@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-WX39463",
+  "summary": "Security fix for GO-2026-5932 applied in: migrate 4.19.1-r7",
+  "details": "Security vulnerability affects the migrate package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "migrate",
+        "purl": "pkg:apk/cleanstart/migrate"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.19.1-r7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GO-2026-5932"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-WX39463.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GO-2026-5932"
+    }
+  ],
+  "published": "2026-12-25T00:37:09.113587Z",
+  "modified": "2026-12-24T04:27:42Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
