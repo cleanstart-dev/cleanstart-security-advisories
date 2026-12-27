@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-ED19939",
+  "summary": "Security fix for GHSA-vqwm-jvq2-mfwc applied in: keycloak 26.5.7-r15, keycloak 26.8.3-r2",
+  "details": "Security vulnerability affects the keycloak package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "keycloak",
+        "purl": "pkg:apk/cleanstart/keycloak"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "26.5.7-r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "keycloak",
+        "purl": "pkg:apk/cleanstart/keycloak"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "26.8.3-r2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-vqwm-jvq2-mfwc"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-ED19939.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-vqwm-jvq2-mfwc"
+    }
+  ],
+  "published": "2026-12-27T00:36:37.320084Z",
+  "modified": "2026-12-26T08:24:18Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
