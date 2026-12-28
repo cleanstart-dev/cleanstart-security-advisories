@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-VZ53456",
+  "summary": "Security fix for GHSA-fwxx-3x64-3p3m applied in: cosign 2.4.3-r4",
+  "details": "Security vulnerability affects the cosign package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "cosign",
+        "purl": "pkg:apk/cleanstart/cosign"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.4.3-r4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-fwxx-3x64-3p3m"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-VZ53456.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-fwxx-3x64-3p3m"
+    }
+  ],
+  "published": "2026-12-28T00:37:02.207820Z",
+  "modified": "2026-12-26T20:03:58Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
