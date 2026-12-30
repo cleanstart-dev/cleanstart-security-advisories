@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-WE61347",
+  "summary": "Security fix for GHSA-gxcm-8fhf-v7x9 applied in: rundeck 6.1.0-r10",
+  "details": "Security vulnerability affects the rundeck package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "rundeck",
+        "purl": "pkg:apk/cleanstart/rundeck"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.0-r10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-gxcm-8fhf-v7x9"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-WE61347.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-gxcm-8fhf-v7x9"
+    }
+  ],
+  "published": "2026-12-29T17:08:55.970476Z",
+  "modified": "2026-12-28T12:14:12Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
