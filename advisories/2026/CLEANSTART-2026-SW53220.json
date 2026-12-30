@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-SW53220",
+  "summary": "Security fix for GHSA-fjhj-hvgg-j937 applied in: harbor 2.13.6-r3, harbor 2.14.5-r1, harbor-registry 3.1.2-r3, gitaly 19.5.1-r1",
+  "details": "GHSA-fjhj-hvgg-j937 affects multiple packages. This issue is resolved in later releases. See references for individual vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "harbor",
+        "purl": "pkg:apk/cleanstart/harbor"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.13.6-r3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "harbor",
+        "purl": "pkg:apk/cleanstart/harbor"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.14.5-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "harbor-registry",
+        "purl": "pkg:apk/cleanstart/harbor-registry"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.1.2-r3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "gitaly",
+        "purl": "pkg:apk/cleanstart/gitaly"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "19.5.1-r1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-fjhj-hvgg-j937"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-SW53220.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937"
+    }
+  ],
+  "published": "2026-12-29T17:05:32.619721Z",
+  "modified": "2026-12-29T05:14:44Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}

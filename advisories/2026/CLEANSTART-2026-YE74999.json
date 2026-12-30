@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-YE74999",
+  "summary": "Security fix for GHSA-mh2q-q3fh-2475 applied in: kyverno-policy-reporter 3.5.0-r1, amazon-cloudwatch-agent-operator 3.4.0-r0, amazon-cloudwatch-agent-operator-fips 3.4.0-r0, eks-distro-coredns 1.35.7-r1, eks-distro-kube-proxy 1.35.7-r0, eks-distro-kubernetes-csi-external-provisioner 1.35.7-r0, eks-distro-kubernetes-csi-external-provisioner-fips 1.35.7-r0",
+  "details": "GHSA-mh2q-q3fh-2475 affects multiple packages. This issue is resolved in later releases. See references for individual vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "kyverno-policy-reporter",
+        "purl": "pkg:apk/cleanstart/kyverno-policy-reporter"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.5.0-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "amazon-cloudwatch-agent-operator",
+        "purl": "pkg:apk/cleanstart/amazon-cloudwatch-agent-operator"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.0-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "amazon-cloudwatch-agent-operator-fips",
+        "purl": "pkg:apk/cleanstart/amazon-cloudwatch-agent-operator-fips"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.0-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-coredns",
+        "purl": "pkg:apk/cleanstart/eks-distro-coredns?arch=x86_64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-coredns",
+        "purl": "pkg:apk/cleanstart/eks-distro-coredns?arch=aarch64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-kube-proxy",
+        "purl": "pkg:apk/cleanstart/eks-distro-kube-proxy?arch=x86_64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-kube-proxy",
+        "purl": "pkg:apk/cleanstart/eks-distro-kube-proxy?arch=aarch64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-kubernetes-csi-external-provisioner",
+        "purl": "pkg:apk/cleanstart/eks-distro-kubernetes-csi-external-provisioner?arch=x86_64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-kubernetes-csi-external-provisioner",
+        "purl": "pkg:apk/cleanstart/eks-distro-kubernetes-csi-external-provisioner?arch=aarch64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-kubernetes-csi-external-provisioner-fips",
+        "purl": "pkg:apk/cleanstart/eks-distro-kubernetes-csi-external-provisioner-fips?arch=x86_64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "eks-distro-kubernetes-csi-external-provisioner-fips",
+        "purl": "pkg:apk/cleanstart/eks-distro-kubernetes-csi-external-provisioner-fips?arch=aarch64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.35.7-r0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-mh2q-q3fh-2475"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-YE74999.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-mh2q-q3fh-2475"
+    }
+  ],
+  "published": "2026-12-29T19:38:01.947359Z",
+  "modified": "2026-06-12T11:53:02Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
