@@ -1,40 +1,77 @@
-# Cleanstart OS Vulnerability Database
-Official vulnerability database for Cleanstart OS in OSV format.
+# CleanStart Security Advisories
 
-## About
-This repository contains vulnerabilities and security advisories for CleanStart OS packages. All vulnerabilities and respective advisories are formatted according to the OSV schema.
+This repository holds CleanStart's security advisories for packages in the CleanStart
+distribution. Each advisory is one machine-readable record in the
+[OSV format](https://ossf.github.io/osv-schema/).
 
-## Usage
-- Browse vulnerabilities in `/advisories/` directory
-- Organized by year
-- Each file represents one vulnerability
-- OSV database syncs from this repository
+The records tell you which CleanStart package a vulnerability affects, which versions are
+affected, and the CleanStart version that fixes it, when a fix has shipped.
 
-## Data Format
-- OSV Schema version: OSV 1.7.3
-- Ecosystem: CleanStart
-- ID Format: CLEANSTART-YYYY-AZNNNNN 
+## Record format
 
-## Validation
-- **JSON Schema Validation**: See [validation/README.md](validation/README.md) for detailed validation instructions
+- Format: OSV. New and updated records declare `"schema_version": "1.9.2"`. Older records may
+  declare an earlier OSV schema version.
+- Ecosystem: `CleanStart`. Each affected package has `"ecosystem": "CleanStart"` and a package URL
+  of the form `pkg:apk/cleanstart/<package>`.
+- Upstream identifiers, such as CVE and GHSA IDs, are listed in the record's `upstream` field.
+- Each record has an `ADVISORY` reference that links to its own file in this repository.
+- A withdrawn record stays in the repository and has a `withdrawn` timestamp. It is not deleted.
 
-## Resources
-- CleanStart Organization URL: https://www.cleanstart.com/ 
-- CleanStart Advisory Reference: https://github.com/cleanstart-dev/cleanstart-security-advisories
-- OSV Database: https://osv.dev
-- OSV Schema: https://ossf.github.io/osv-schema/
+## Layout
 
-## Reporting Vulnerabilities
-Feel free to report security issues by writing to us to security@cleanstart.com.
+```
+advisories/<year>/CLEANSTART-<year>-<id>.json
+```
 
+There is one file per advisory. The file name is the advisory ID with `.json` added. `<year>`
+is the year in the ID, so every file is in the folder named for that year.
 
-Alternatively, you can raise a security issue in this repository also. 
+## Identifiers
 
-## About CleanStart
-CleanStart is dedicated to reshaping the landscape of software supply chain security. With seamless integration, combined with continuous monitoring and vulnerability intelligence, CleanStart provides a platform that secures every step from development to delivery.
-Our main goal is to make security easy for users while taking on the hard work of finding and fixing security issues.   
+CleanStart advisory IDs look like `CLEANSTART-YYYY-XXNNNNN`: the year, two capital letters,
+then five digits (for example, `CLEANSTART-2026-AB12345`).
 
-Here's how we do it:  
-We try to make security fit seamlessly into developers' work so they can keep moving fast without sacrificing safety. 
-Security Empowerment: With our tools, security teams can set up strong security rules and make sure they're followed, keeping the whole supply chain safe. 
-We are committed to enabling faster detection and response to threats, increasing trust, and empowering organizations to develop software with confidence by minimizing developer disruption and empowering security teams.
+- An ID is the permanent key for one advisory. It always refers to the same vulnerability in the
+  same CleanStart package, and it is never reused for anything else.
+- Use the `upstream` field to link a CleanStart advisory to its CVE or GHSA.
+- The year in an ID is only part of the name. It is not the disclosure date, the CVE year or the
+  publication date. Use the `published` and `modified` fields for dates.
+
+## Using the advisories
+
+### OSV.dev and osv-scanner
+
+OSV.dev imports these records under the `CleanStart` ecosystem. You can read a record from the
+OSV.dev API:
+
+```
+curl -s https://api.osv.dev/v1/vulns/CLEANSTART-YYYY-XXNNNNN
+curl -s https://api.osv.dev/v1/query -d '{"package":{"ecosystem":"CleanStart","name":"<package>"}}'
+```
+
+You can also download all CleanStart records as a single archive:
+`https://osv-vulnerabilities.storage.googleapis.com/CleanStart/all.zip`.
+
+[osv-scanner](https://google.github.io/osv-scanner/) checks packages against OSV.dev:
+
+```
+osv-scanner scan -r <directory>
+```
+
+For offline scanning, osv-scanner can download its databases first with
+`--download-offline-databases` and then run with `--offline`.
+
+### Grype and Trivy
+
+As of the date of this README, the published OS support lists for Grype and Trivy do not include
+CleanStart. Neither tool documents reading this repository directly.
+
+## Reporting a vulnerability
+
+Please report security issues privately to **security@cleanstart.com**. Do not open a public issue.
+[SECURITY.md](SECURITY.md) explains what to include and what happens next.
+
+## Licence
+
+The advisory records in this repository are licensed under the Apache License, Version 2.0. See
+[LICENSE](LICENSE).

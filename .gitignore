@@ -13,3 +13,7 @@ scripts/introduced_multi_cve_skipped.json
 scripts/nvd_cache.json
 __pycache__/
 scripts/add_severity.py
+# ADV-1785: local Python environments and build output
+venv/
+.venv/
+*.py[cod]
