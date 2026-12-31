@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.7.3",
+  "schema_version": "1.9.2",
   "id": "CLEANSTART-2026-BX77375",
   "summary": "security issue was discovered in Kubernetes where a user may be able to redirect pod traffic to private networks on a Node",
   "details": "Security vulnerability affects the nfs-subdir-external-provisioner package. A security issue was discovered in Kubernetes where a user may be able to redirect pod traffic to private networks on a Node.",
@@ -22,7 +22,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "nfs-subdir-external-provisioner fixed at 4.0.2-r4 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     }
   ],
   "upstream": [
@@ -52,5 +75,10 @@
   ],
   "related": [],
   "credits": [],
-  "database_specific": {}
+  "database_specific": {
+    "cleanstart_status": "fixed",
+    "generated_by": "process_apkbuild_to_osv.py",
+    "generated_via": "aports-secfixes",
+    "severity_status": "assigned"
+  }
 }

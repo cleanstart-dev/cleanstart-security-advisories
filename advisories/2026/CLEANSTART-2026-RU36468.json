@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.7.3",
+  "schema_version": "1.9.2",
   "id": "CLEANSTART-2026-RU36468",
   "summary": "Security fixes for CVE-2026-0636, CVE-2026-3260, CVE-2026-33558, CVE-2026-33870, CVE-2026-33871, CVE-2026-3505, CVE-2026-35554, CVE-2026-41417, CVE-2026-42402, CVE-2026-42403, CVE-2026-42404, CVE-2026-42578, CVE-2026-42579, CVE-2026-42580, CVE-2026-42581, CVE-2026-42583, CVE-2026-42584, CVE-2026-42585, CVE-2026-42587, CVE-2026-5588, CVE-2026-5598, ghsa-287c-fxr7-3w6c, ghsa-2hfh-9h53-qc24, ghsa-38f8-5428-x5cv, ghsa-45q3-82m4-75jr, ghsa-57rv-r2g8-2cj3, ghsa-5qcv-4rpc-jp93, ghsa-72hv-8253-57qq, ghsa-c3fc-8qff-9hwx, ghsa-cj8j-37rh-8475, ghsa-cm33-6792-r9fm, ghsa-f6hv-jmp6-3vwv, ghsa-g36m-9g3m-2vmp, ghsa-m4cv-j2px-7723, ghsa-mj4r-2hfc-f8p6, ghsa-p93r-85wp-75v3, ghsa-pwqr-wmgm-9rr8, ghsa-v8h7-rr48-vmmv, ghsa-w9fj-cfpg-grvv, ghsa-wf66-mphr-4c4r, ghsa-wg6q-6289-32hp, ghsa-xxqh-mfjm-7mv9 applied in versions: 39.0.1-r0",
   "details": "Multiple security vulnerabilities affect the wildfly package. These issues are resolved in later releases. See references for individual vulnerability details.",
@@ -21,7 +21,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "wildfly fixed at 39.0.1-r0 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     }
   ],
   "upstream": [
@@ -331,5 +354,10 @@
   "withdrawn": "2026-09-18T11:59:01.768079Z",
   "modified": "2026-09-18T11:59:01.768079Z",
   "credits": [],
-  "database_specific": {}
+  "database_specific": {
+    "cleanstart_status": "fixed",
+    "generated_by": "process_apkbuild_to_osv.py",
+    "generated_via": "aports-secfixes",
+    "severity_status": "not_assigned"
+  }
 }

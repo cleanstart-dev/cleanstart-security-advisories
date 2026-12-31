@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.7.3",
+  "schema_version": "1.9.2",
   "id": "CLEANSTART-2026-EI57937",
   "summary": "Security fix for GHSA-cp6g-7hqx-qxhp applied in: argo-cd 3.1.16-r1, argo-cd 3.2.12-r0, argo-cd 3.3.11-r0, argo-cd 3.3.12-r0, elastic-beats 9.2.8-r3, elastic-beats 9.3.4-r4, external-secrets 2.3.0-r1, external-secrets-fips 2.7.0-r1, external-secrets-operator 2.5.0-r3, grafana 12.2.10-r1, opentelemetry-collector-contrib 0.153.0-r1, prometheus 3.10.0-r4, prometheus 3.11.3-r3, prometheus-operator 0.89.0-r3, tempo 2.10.4-r1, tkn-fips 0.44.2-r0, vault 1.20.4-r7, vault 1.21.4-r7, weaviate-fips 1.38.1-r0",
   "details": "GHSA-cp6g-7hqx-qxhp affects multiple packages. This issue is resolved in later releases. See references for individual vulnerability details.",
@@ -22,7 +22,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "argo-cd fixed at 3.1.16-r1 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -42,7 +65,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "argo-cd fixed at 3.2.12-r0 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -62,7 +108,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "argo-cd fixed at 3.3.11-r0 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -82,7 +151,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "argo-cd fixed at 3.3.12-r0 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -102,7 +194,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "elastic-beats fixed at 9.2.8-r3 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -122,7 +237,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "elastic-beats fixed at 9.3.4-r4 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -142,7 +280,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "external-secrets fixed at 2.3.0-r1 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -162,7 +323,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "external-secrets-fips fixed at 2.7.0-r1 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -182,7 +366,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "external-secrets-operator fixed at 2.5.0-r3 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -202,7 +409,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "grafana fixed at 12.2.10-r1 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -222,7 +452,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "opentelemetry-collector-contrib fixed at 0.153.0-r1 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -242,7 +495,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "prometheus fixed at 3.10.0-r4 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -262,7 +538,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "prometheus fixed at 3.11.3-r3 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -282,7 +581,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "prometheus-operator fixed at 0.89.0-r3 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -302,7 +624,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "tempo fixed at 2.10.4-r1 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -322,7 +667,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "tkn-fips fixed at 0.44.2-r0 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -342,7 +710,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "vault fixed at 1.20.4-r7 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -362,7 +753,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "vault fixed at 1.21.4-r7 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     },
     {
       "package": {
@@ -382,7 +796,30 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "branch_split": false,
+        "component_location": {
+          "paths": [],
+          "reason": "carried from APKBUILD secfixes, not a scan finding",
+          "source": null
+        },
+        "derivation": "weaviate-fips fixed at 1.38.1-r0 per APKBUILD secfixes",
+        "provenance": {
+          "determined_by": "aports-secfixes",
+          "generated_via": "aports-secfixes",
+          "index_sha256": null,
+          "is_public_surface": null,
+          "unsupplied": {
+            "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against",
+            "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+          }
+        },
+        "severity": null,
+        "shipped_version": null,
+        "source": "aports-secfixes",
+        "status": "fixed"
+      }
     }
   ],
   "upstream": [
@@ -412,5 +849,10 @@
   ],
   "related": [],
   "credits": [],
-  "database_specific": {}
+  "database_specific": {
+    "cleanstart_status": "fixed",
+    "generated_by": "process_apkbuild_to_osv.py",
+    "generated_via": "aports-secfixes",
+    "severity_status": "assigned"
+  }
 }
