@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-PZ66065",
+  "summary": "Security fix for GHSA-48wh-rfv8-m6cr applied in: rclone 1.74.4-r8, rclone 1.76.0-r3",
+  "details": "Security vulnerability affects the rclone package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "rclone",
+        "purl": "pkg:apk/cleanstart/rclone"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.74.4-r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "rclone",
+        "purl": "pkg:apk/cleanstart/rclone"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.76.0-r3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-48wh-rfv8-m6cr"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-PZ66065.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-48wh-rfv8-m6cr"
+    }
+  ],
+  "published": "2026-12-31T00:36:49.619816Z",
+  "modified": "2026-12-30T08:10:45Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}

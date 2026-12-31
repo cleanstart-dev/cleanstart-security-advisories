@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-RU81691",
+  "summary": "Security fix for GHSA-gqhc-vf4h-h7hg applied in: loki-fips 3.6.24-r1",
+  "details": "Security vulnerability affects the loki-fips package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "loki-fips",
+        "purl": "pkg:apk/cleanstart/loki-fips?arch=x86_64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.24-r1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "loki-fips",
+        "purl": "pkg:apk/cleanstart/loki-fips?arch=aarch64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.24-r1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-gqhc-vf4h-h7hg"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-RU81691.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-gqhc-vf4h-h7hg"
+    }
+  ],
+  "published": "2026-12-31T00:36:34.080874Z",
+  "modified": "2026-12-30T12:19:29Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}

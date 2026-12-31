@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-OM90257",
+  "summary": "Security fix for GHSA-gg5p-4pp8-7j5x applied in: rclone 1.74.4-r8",
+  "details": "Security vulnerability affects the rclone package. This issue is resolved in later releases. See references for vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "rclone",
+        "purl": "pkg:apk/cleanstart/rclone"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.74.4-r8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-gg5p-4pp8-7j5x"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-OM90257.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-gg5p-4pp8-7j5x"
+    }
+  ],
+  "published": "2026-12-31T00:36:53.398463Z",
+  "modified": "2026-12-30T06:40:09Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}

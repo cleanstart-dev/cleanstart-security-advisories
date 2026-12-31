@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.7.3",
+  "id": "CLEANSTART-2026-QW41031",
+  "summary": "Security fix for GHSA-c8wq-grc8-qgrw applied in: gitlab-shell 14.56.1-r2, rclone 1.74.4-r8, gitlab-shell 14.58.0-r1",
+  "details": "GHSA-c8wq-grc8-qgrw affects multiple packages. This issue is resolved in later releases. See references for individual vulnerability details.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "gitlab-shell",
+        "purl": "pkg:apk/cleanstart/gitlab-shell"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "14.56.1-r2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "rclone",
+        "purl": "pkg:apk/cleanstart/rclone"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.74.4-r8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "CleanStart",
+        "name": "gitlab-shell",
+        "purl": "pkg:apk/cleanstart/gitlab-shell"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "14.58.0-r1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "GHSA-c8wq-grc8-qgrw"
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-QW41031.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/GHSA-c8wq-grc8-qgrw"
+    }
+  ],
+  "published": "2026-12-31T00:37:17.027009Z",
+  "modified": "2026-12-29T07:06:41Z",
+  "severity": null,
+  "related": [],
+  "credits": [],
+  "database_specific": {}
+}
