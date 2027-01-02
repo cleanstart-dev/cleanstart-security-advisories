@@ -15,6 +15,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # ADV-1796: the default branch's copy of the eligibility check, never the PR's code
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
       - name: Get PR number from triggering workflow
         id: get-pr
         env:
@@ -31,10 +37,17 @@ jobs:
           else
             echo "pr_number=$PR_NUMBER" >> $GITHUB_OUTPUT
             echo "Found PR #$PR_NUMBER"
+            # ADV-1796: only allow-listed authors, same-repo branches, added/modified advisories/*.json
+            if bash .github/scripts/auto-merge-eligible.sh "$PR_NUMBER"; then
+              echo "eligible=true" >> $GITHUB_OUTPUT
+            else
+              echo "eligible=false" >> $GITHUB_OUTPUT
+              echo "PR #$PR_NUMBER is left for human review"
+            fi
           fi
 
       - name: Approve PR (required for branch protection bypass)
-        if: steps.get-pr.outputs.pr_number != '' && github.event.workflow_run.conclusion == 'success'
+        if: steps.get-pr.outputs.eligible == 'true' && github.event.workflow_run.conclusion == 'success'
         env:
           GH_TOKEN: ${{ secrets.ADMIN_TOKEN }}
           REPO: ${{ github.repository }}
@@ -43,12 +56,13 @@ jobs:
           gh pr review $PR_NUMBER --repo $REPO --approve --body "Auto-approved: OSV validation passed." || true
 
       - name: Merge or Close PR
-        if: steps.get-pr.outputs.pr_number != ''
+        if: steps.get-pr.outputs.eligible == 'true'
         env:
           GH_TOKEN: ${{ secrets.ADMIN_TOKEN || secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           PR_NUMBER: ${{ steps.get-pr.outputs.pr_number }}
           CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           echo "PR #$PR_NUMBER — Validate conclusion: $CONCLUSION"
 
@@ -66,6 +80,7 @@ jobs:
               --squash \
               --admin \
               --delete-branch \
+              --match-head-commit "$HEAD_SHA" \
               --subject "$(gh pr view $PR_NUMBER --repo $REPO --json title --jq '.title')"
           else
             echo "❌ Validation failed ($CONCLUSION) — Closing PR #$PR_NUMBER"
