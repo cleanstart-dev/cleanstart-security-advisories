@@ -14,6 +14,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # ADV-1796: the default branch's copy of the eligibility check
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
       - name: Merge validated PRs, close rest
         env:
           GH_TOKEN: ${{ secrets.ADMIN_TOKEN }}
@@ -44,6 +50,12 @@ jobs:
             NUMBER=$(_jq '.number')
             BRANCH=$(_jq '.headRefName')
             CREATED=$(_jq '.createdAt' | cut -c1-10)
+
+            # ADV-1796: PRs outside the auto-merge rules are neither merged nor closed; a human reviews them
+            if ! REASON=$(bash .github/scripts/auto-merge-eligible.sh "$NUMBER"); then
+              echo "⏭️  Skipping PR #$NUMBER ($BRANCH): $REASON"
+              continue
+            fi
 
             # Check validate-osv conclusion
             CONCLUSION=$(_jq '.statusCheckRollup[] | select(.name=="validate-osv") | select(.status=="COMPLETED") | .conclusion' 2>/dev/null | head -1)
